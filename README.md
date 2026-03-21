@@ -1,2 +1,3 @@
-# hyper-blockchain-dapp-mzho
-A blockchain decentralized application for modern development workflows
+# Hyper Blockchain Dapp Mzho
+
+A blockchain decentralized application for modern development workflows.
